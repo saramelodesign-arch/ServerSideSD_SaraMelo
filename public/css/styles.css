@@ -1,0 +1,29 @@
+
+
+body {
+  background-color: #f3f7f4; /* cor de fundo suave */
+  font-family: system-ui, Arial, sans-serif;
+  margin: 0;
+}
+
+.page {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 24px;
+  text-align: center;
+}
+
+.title,
+.subtitle {
+  text-align: center;
+}
+
+
+.hero-img {
+  width: 100%;
+  max-width: 1000px;     /* limite visual */
+  height: auto;         /* mantém proporção */
+  border-radius: 16px;
+  display: block;
+  margin: 24px auto;    /* centra a imagem */
+}
